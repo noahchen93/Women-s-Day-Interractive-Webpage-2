@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绽放：多样与共生</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white overflow-hidden">
+    <div id="ui-container" class="absolute inset-0 z-10 flex flex-col items-center justify-center p-4 sm:p-8 pointer-events-none transition-opacity duration-1000">
+        <div id="initial-text" class="text-center">
+            <h1 class="text-4xl md:text-6xl font-thin tracking-wider">绽放：多样与共生</h1>
+            <p class="text-lg md:text-xl font-light mt-4 text-gray-300">致敬国际妇女节</p>
+        </div>
+        <div id="interaction-prompt" class="text-center mt-12 opacity-0 transition-opacity duration-1000">
+            <p class="text-base md:text-lg font-light text-gray-300">移动鼠标汇聚光芒</p>
+            <p class="text-base md:text-lg font-light text-gray-300">点击分享祝福</p>
+        </div>
+    </div>
+
+    <div id="interaction-hint" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-gray-400 text-sm font-light transition-opacity duration-1000">
+        <p>移动鼠标，感受力量的汇聚与祝福的传递</p>
+    </div>
+    
+    <canvas id="webgl-canvas" role="img" aria-label="交互式数字艺术作品《绽放：多样与共生》。抽象的光粒子向外绽放，然后汇聚向用户的鼠标指针。点击后，粒子会以最终祝福的形式向外迸发。"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
